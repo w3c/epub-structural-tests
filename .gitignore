@@ -105,3 +105,6 @@ dist
 
 .vscode/
 Attic/
+node_modules/
+.gitignore
+
