@@ -1,4 +1,4 @@
-		<section id="app-rendering-vocab">
+<html><head></head><body><section id="app-rendering-vocab">
 			<h3>Package rendering vocabulary</h3>
 
 			<p>The prefix URL for <a href="#sec-default-vocab">referencing these properties</a> is
@@ -7,8 +7,7 @@
 			<p>The "<code>rendition:</code>" prefix is <a href="#sec-metadata-reserved-prefixes">reserved for use</a>
 				with the package rendering properties and does not have to be declared in the [=package document=].</p>
 
-			<section id="sec-layout-specify" data-epubcheck="true"
-				data-tests="https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L22,https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L27,https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L36,https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L43,https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L50,https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L59,https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L64">
+			<section id="sec-layout-specify" data-epubcheck="true" data-tests="https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L22,https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L27,https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L36,https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L43,https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L50,https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L59,https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L64">
 				<h4>Layout control</h4>
 
 				<section id="layout-def">
@@ -27,8 +26,7 @@
 								<td>
 									<p>The <code>rendition:layout</code> property specifies whether the EPUB publication
 										is reflowable, pre-paginated or a roll.</p>
-									<p>For reflowable and pre-paginated publications, the global layout MAY be <a
-											href="#layout-overrides">overriden</a> for individual [=EPUB content
+									<p>For reflowable and pre-paginated publications, the global layout MAY be <a href="#layout-overrides">overriden</a> for individual [=EPUB content
 										documents=].</p>
 								</td>
 							</tr>
@@ -67,14 +65,13 @@
 							</tr>
 							<tr>
 								<th>Extends:</th>
-								<td>Only applies to the EPUB publication. MUST NOT be used when the <a
-										href="#attrdef-refines"><code>refines</code> attribute</a> is present.</td>
+								<td>Only applies to the EPUB publication. MUST NOT be used when the <a href="#attrdef-refines"><code>refines</code> attribute</a> is present.</td>
 							</tr>
 						</tbody>
 					</table>
 				</section>
 
-				<section id="layout-overrides">
+				<section id="layout-overrides" data-epubcheck="true" data-tests="https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L59,https://w3c.github.io/epub-structural-tests/#08-layout_layout.feature_L64">
 					<h5>Layout overrides</h5>
 
 					<section id="sec-layout-pre-paginated">
@@ -170,8 +167,7 @@
 								<th>Application:</th>
 								<td>
 									<p>MAY be specified only for spine [^itemref^] elements.</p>
-									<p>MUST NOT be paired with any other <a href="#spread-placement">prefixed</a> or <a
-											href="#app-itemref-properties-vocab">unprefixed</a> spread placement
+									<p>MUST NOT be paired with any other <a href="#spread-placement">prefixed</a> or <a href="#app-itemref-properties-vocab">unprefixed</a> spread placement
 										property.</p>
 								</td>
 							</tr>
@@ -193,8 +189,7 @@
 							<tr>
 								<th>Description:</th>
 								<td>
-									<p>The <code>rendition:page-spread-left</code> property is an alias of the <code><a
-												href="#page-spread-left">page-spread-left</a></code> property for
+									<p>The <code>rendition:page-spread-left</code> property is an alias of the <code><a href="#page-spread-left">page-spread-left</a></code> property for
 										placing a spine item in the left-hand slot of a two-page spread.</p>
 								</td>
 							</tr>
@@ -202,10 +197,8 @@
 								<th>Application:</th>
 								<td>
 									<p>MAY be specified only for spine [^itemref^] elements.</p>
-									<p>MAY be paired with the <code>page-spread-left</code> from the <a
-											href="#app-itemref-properties-vocab">spine properties vocabulary</a> but
-										MUST NOT be paired with any other <a href="#spread-placement">prefixed</a> or <a
-											href="#app-itemref-properties-vocab">unprefixed</a> spread placement
+									<p>MAY be paired with the <code>page-spread-left</code> from the <a href="#app-itemref-properties-vocab">spine properties vocabulary</a> but
+										MUST NOT be paired with any other <a href="#spread-placement">prefixed</a> or <a href="#app-itemref-properties-vocab">unprefixed</a> spread placement
 										property.</p>
 								</td>
 							</tr>
@@ -227,8 +220,7 @@
 							<tr>
 								<th>Description:</th>
 								<td>
-									<p>The <code>rendition:page-spread-right</code> property is an alias of the <code><a
-												href="#page-spread-right">page-spread-right</a></code> property for
+									<p>The <code>rendition:page-spread-right</code> property is an alias of the <code><a href="#page-spread-right">page-spread-right</a></code> property for
 										placing a spine item in the right-hand slot of a two-page spread.</p>
 								</td>
 							</tr>
@@ -236,10 +228,8 @@
 								<th>Application:</th>
 								<td>
 									<p>MAY be specified only for spine [^itemref^] elements.</p>
-									<p>MAY be paired with the <code>page-spread-right</code> from the <a
-											href="#app-itemref-properties-vocab">spine properties vocabulary</a> but
-										MUST NOT be paired with any other <a href="#spread-placement">prefixed</a> or <a
-												href="#app-itemref-properties-vocab">unprefixed</a> spread placement
+									<p>MAY be paired with the <code>page-spread-right</code> from the <a href="#app-itemref-properties-vocab">spine properties vocabulary</a> but
+										MUST NOT be paired with any other <a href="#spread-placement">prefixed</a> or <a href="#app-itemref-properties-vocab">unprefixed</a> spread placement
 										property.</p>
 								</td>
 							</tr>
@@ -249,8 +239,7 @@
 			</section>
 		</section>
 
-		<section id="sec-rendering-custom-properties" data-epubcheck="true"
-			data-tests="https://w3c.github.io/epub-structural-tests/#D-vocabularies_package-rendering-vocab.feature_L19">
+		<section id="sec-rendering-custom-properties" data-epubcheck="true" data-tests="https://w3c.github.io/epub-structural-tests/#D-vocabularies_package-rendering-vocab.feature_L19">
 			<h4>Custom rendering properties</h4>
 
 			<p>Custom properties and [=EPUB spine | spine=] overrides can be included in the [=package document=] to
@@ -264,3 +253,4 @@
 			<p>If extensions are needed for use by multiple independent reading systems, the preferred method is to
 				extend the package rendering vocabulary through a revision to this standard.</p>
 		</section>
+</body></html>
