@@ -6,12 +6,12 @@ const fs = fs_old_school.promises;
 
 /**
  * Add a new HTML Element to a parent, and return the new element
- * 
+ *
  * @param parent The parent HTML Element
  * @param element The new element's name
  * @param content The new element's (HTML) content
  * @returns the new element
- * 
+ *
  * @internal
  */
 function add_child(parent: HTMLElement, element: string, content: string|undefined = undefined): HTMLElement {
@@ -25,7 +25,7 @@ function add_child(parent: HTMLElement, element: string, content: string|undefin
 /**
  * Convert the information as described in the input JSON file into a format more easily usable
  * to generate HTML tables for the tests, one for each specification sections.
- *  
+ *
  * @param dom the DOM of the specification file, used to extract the section headers
  * @param inp information on the tests as described in the input JSON file
  * @returns consolidated tests, grouped by section information
@@ -45,7 +45,7 @@ export function convert_input(dom: JSDOM, inp: TestSuite): TestDescription {
             const section = list.item(i);
             const id = section?.id || null;
             if (id) ids.push(id);
-        }    
+        }
     }
 
     // Find the section title based on the ID; the assumption is that
@@ -84,11 +84,10 @@ export function convert_input(dom: JSDOM, inp: TestSuite): TestDescription {
             url_table_row : `${Constants.TEST_REPORT_URL}#${id}`,
             test_scenario: test.scenario,
         }
-
     }
 
     // Main loop: creating an object, keyed with the section id, and containing
-    // the tests descriptions and the section data 
+    // the tests descriptions and the section data
     for (const test of inp) {
         const test_reference = create_TestReference(test);
         // Loop through the ID values
@@ -123,16 +122,16 @@ export function convert_input(dom: JSDOM, inp: TestSuite): TestDescription {
 
     // Removing the key and producing just the section-tests pairs that is required for the output
     // Due to the previous ordering step, the values are in the right order.
-    return keys.map( (id: string): SectionTests => idSectionMapping[id] );    
+    return keys.map( (id: string): SectionTests => idSectionMapping[id] );
 }
 
 
 /**
- * Create the HTML fragment for the test tables. Each section is in its own (HTML) section and 
+ * Create the HTML fragment for the test tables. Each section is in its own (HTML) section and
  * the corresponding tests are in a table.
- * 
+ *
  * The function returns an HTML fragment serialized in a string (to be included via respec into the final report)
- * 
+ *
  * @param data consolidated data on all the tests
  * @returns HTML fragment serialized as string
  */
@@ -187,10 +186,10 @@ export function convert_input(dom: JSDOM, inp: TestSuite): TestDescription {
 
 /**
  * Modify the specification: for each section that appears in the text:
- * 
+ *
  * * add a `data-epubcheck=true` attribute
  * * add a `data-tests` attribute (defined by respec) with the absolute URL-s of the tests
- * 
+ *
  * @param dom the DOM of the specification file, used to extract the section headers
  * @param section_tests list of test descriptions, by sections
  * @returns the modified (HTML) text of the specification

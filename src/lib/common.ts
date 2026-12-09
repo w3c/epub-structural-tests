@@ -4,27 +4,26 @@ export namespace Constants {
     export const TEST_REPORT_URL = 'https://w3c.github.io/epub-structural-tests/' ;
 
     /** Location for the resulting spec */
-    export const SPEC_DIR: string = 'epub34/authoring'
+    export const SPEC_DIR: string = 'epub-spec/epub34/authoring'
 
     /** Location for the vocabulary specs */
-    export const VOCAB_DIR: string = 'epub34/authoring/vocab'
+    export const VOCAB_DIR: string = 'epub-spec/epub34/authoring/vocab'
 
     /** Location for the original spec */
-    export const SPEC_DIR_ORIG = 'epub34-orig/authoring'
-    
-    /** Location for the original vocabulary specs */
-    export const VOCAB_DIR_ORIG: string = 'epub34-orig/authoring/vocab'
+    export const SPEC_DIR_ORIG = 'epub-spec-orig/epub34/authoring'
 
+    /** Location for the original vocabulary specs */
+    export const VOCAB_DIR_ORIG: string = 'epub-spec-orig/epub34/authoring/vocab'
 
     /** Location for the specification source */
     export const SPECS: string[] = [
-        'epub34-orig/authoring/index.html',
-        'epub34-orig/authoring/vocab/item-properties.html',
-        'epub34-orig/authoring/vocab/itemref-properties.html',
-        'epub34-orig/authoring/vocab/link.html',
-        'epub34-orig/authoring/vocab/meta-property.html',
-        'epub34-orig/authoring/vocab/rendering.html',
-        'epub34-orig/authoring/vocab/overlays.html',
+        'epub-spec-orig/epub34/authoring/index.html',
+        'epub-spec-orig/epub34/authoring/vocab/item-properties.html',
+        'epub-spec-orig/epub34/authoring/vocab/itemref-properties.html',
+        'epub-spec-orig/epub34/authoring/vocab/link.html',
+        'epub-spec-orig/epub34/authoring/vocab/meta-property.html',
+        'epub-spec-orig/epub34/authoring/vocab/rendering.html',
+        'epub-spec-orig/epub34/authoring/vocab/overlays.html',
     ];
 
     /** Location online for the specification source */
@@ -57,7 +56,7 @@ export interface Test {
     /** `id` of the corresponding section in the spec */
     xref:     string[];
 
-    /** 
+    /**
      * The "feature" file that contains the test. If the
      * feature files are spread over several directories, it should be of the form
      * `dir/fname`.
@@ -67,7 +66,7 @@ export interface Test {
     /** Line number, within the feature file, for the test. */
     line:     number;
 
-    /** 
+    /**
      * Short description of the scenario of the test. If necessary, this may be a simple
      * HTML fragment.
      */
@@ -87,7 +86,7 @@ export interface Section {
 
     /** Id value for the HTML element, to be used when the spec is manipulated */
     id:    string;
-    
+
     /** URL for that session in the spec */
     url:   string;
 }
